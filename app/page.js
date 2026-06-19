@@ -143,7 +143,7 @@ export default function Home() {
               <div key={p.full} className="flex flex-col items-center">
                 <div className="h-56 w-56 overflow-hidden rounded-full border-4 border-gold/30 shadow-lg">
                   <img
-                    src={i === 0 ? "/photos/groom.jpg" : "/photos/bride.jpg"}
+                    src={i === 0 ? "/photos/grum.png" : "/photos/bridge.jpeg"}
                     alt={p.full}
                     className="h-full w-full object-cover"
                   />

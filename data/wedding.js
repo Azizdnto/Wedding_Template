@@ -3,22 +3,22 @@
 
 export const wedding = {
   groom: {
-    name: "Rangga",
-    full: "Rangga Aditya Pratama",
-    parents: "Putra dari Bapak Soemarno & Ibu Lestari",
-    instagram: "rangga.aditya",
+    name: "Aziz",
+    full: "Aziz Ahadrianto",
+    parents: "Putra dari Bapak Ajo",
+    instagram: "azizdnto",
   },
   bride: {
-    name: "Cinta",
-    full: "Cinta Maharani Putri",
-    parents: "Putri dari Bapak Hendra & Ibu Wulandari",
-    instagram: "cinta.maharani",
+    name: "milla",
+    full: "siti fitri kamilah",
+    parents: "Putra dari bapak oman",
+    instagram: "sfkmillaa_",
   },
 
   // Tanggal acara untuk hitung mundur.
   // Format: new Date(tahun, bulan, tanggal, jam, menit, detik) -> bulan 0=Jan, 11=Des
-  date: new Date(2026, 11, 12, 8, 0, 0),
-  dateText: "Sabtu, 12 Desember 2026",
+  date: new Date(2040, 11, 12, 8, 0, 0),
+  dateText: "Sabtu, 12 Desember 2040",
 
   quote:
     "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya. (QS. Ar-Rum: 21)",
@@ -75,7 +75,7 @@ export const wedding = {
     },
   ],
 
-  hero: "/photos/couple.jpg",
+  hero: "/photos/couple.jpeg",
   gallery: [
     "/photos/g1.jpg",
     "/photos/g2.jpg",
